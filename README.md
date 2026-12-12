@@ -39,19 +39,5 @@ For Software:
 
 *output 
 
-
-### Project Demo
-# Video
-https://drive.google.com/file/d/1mUKDYe_xLOcw4L_uHvAaJnKajreIZ1h3/view?usp=drive_link
-
-
-# Additional Demos
-[Add any extra demo materials/links]
-
-## Team Contributions
-- [Name 1]: KS Samnaya
-- [Name 2]: Lakshmi Vijayakumar
-- [Name 3]: Pavithra AM
-
 ---
 Made with ❤️ at TinkerHub
